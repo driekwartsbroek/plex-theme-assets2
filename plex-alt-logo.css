@@ -1,0 +1,5 @@
+@import url('https://theme-park.dev/css/addons/plex/plex-alt-logo.css');
+
+:root {
+  --plex-alt-logo: url('https://driekwartsbroek.github.io/plex-theme-assets/logo.png');
+}
